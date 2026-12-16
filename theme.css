@@ -1,0 +1,17 @@
+:root{--bg-paper:#fff;--bg-card:#fff;--bg-subtle:#f7f7f7;--text-main:#3c3c3c;--text-secondary:#666;--accent:#46a302;--accent-hover:#3b8c02;--accent-soft:#eefbe2;--border:#e5e5e5;--shadow-sm:none;--shadow-md:none;--radius-sm:12px;--radius-md:14px;--radius-lg:18px;--radius-xl:20px;--font-sans:"Nunito",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+.topbar,.desktop-nav{background:#fff}
+.brand-title{color:var(--accent);font-size:17px;font-weight:800}
+.card,.flashcard,.q-card,.stat-box,.pet-stage-card{border:2px solid var(--border);border-bottom-width:4px;background:#fff}
+.btn-primary,.btn-secondary,.btn-warm,.btn-ghost,.rate-btn,.opt-btn,.zodiac-chip,.nav-tab-btn,.book-item{border:2px solid var(--border);border-bottom-width:4px;border-radius:14px;font-weight:700}
+.btn-primary,.nav-tab-btn.active{background:#58cc02;border-color:#46a302;color:#fff}
+.btn-warm{background:#ffc800;border-color:#d9a900;color:#3c3c3c}
+button:active:not(:disabled){transform:translateY(2px);border-bottom-width:2px}
+.opt-btn.selected{background:#ddf4ff;border-color:#1cb0f6}
+.rate-btn.know{background:#58cc02;border-color:#46a302;color:#fff}
+.rate-btn.vague{background:#ffc800;border-color:#d9a900;color:#3c3c3c}
+.rate-btn.forget{background:#e5484d;border-color:#bd353a;color:#fff}
+.word-main{text-align:center;font-size:42px}
+.phonetic-row{justify-content:center}
+.word-meaning{color:var(--accent);font-size:19px}
+.progress-track{height:12px}.progress-fill{background:#58cc02}
+.mob-nav-item.active{background:var(--accent-soft);box-shadow:inset 0 3px #58cc02}
